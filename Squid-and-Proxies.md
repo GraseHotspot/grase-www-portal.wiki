@@ -12,10 +12,10 @@ See the [cache_dir](http://www.squid-cache.org/Doc/config/cache_dir/) directive 
 An example config file for using squidGuard
 
 **/etc/squid3/grase.d/sguard.conf**
-
-    url_rewrite_program /usr/bin/squidGuard -c /etc/squidguard/squidGuard.conf
-    url_rewrite_children 2
-
+```
+url_rewrite_program /usr/bin/squidGuard -c /etc/squidguard/squidGuard.conf
+url_rewrite_children 2
+```
 Then configure squidGuard as you normally would.
 
 # Dansguardian
@@ -23,14 +23,15 @@ Then configure squidGuard as you normally would.
 Dansguardian is a little harder to setup. Basically, you do a normal Dansguardian setup, but then need to modify the iptables rules. Assume that Squid listens on port 3128, and Dansguardian on 8080.
 
 The existing rules in **/etc/chilli/ipup.sh** are:
-
-    ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 3128 -j DROP
-    ipt -I PREROUTING -t nat -i $TUNTAP -p tcp -s $NET/$MASK ! -d $ADDR --dport 80 -j REDIRECT --to 3128
-
+```bash
+ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 3128 -j DROP
+ipt -I PREROUTING -t nat -i $TUNTAP -p tcp -s $NET/$MASK ! -d $ADDR --dport 80 -j REDIRECT --to 3128
+```
 These need to become:
-
-    ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 3128 -j DROP
-    ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 8080 -j DROP
+```bash
+ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 3128 -j DROP
+ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 8080 -j DROP
+```
     ipt -I PREROUTING -t nat -i $TUNTAP -p tcp -s $NET/$MASK ! -d $ADDR --dport 80 -j REDIRECT --to 8080
 
 Any changes to this file will be overriden when you next upgrade the grase-coova-chilli package, so make sure you keep a copy.
