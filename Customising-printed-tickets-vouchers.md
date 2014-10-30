@@ -2,7 +2,7 @@ In the current nighlies, there is the ability to customise the printed tickets w
 
 An example customisation by a Bart
 
-
+[[images/harry_example_ticket.png]]
 
 ## Pre HTML
 (The IP addresses/urls here should be replaced with ones that point to the correct locations)
