@@ -31,9 +31,8 @@ These need to become:
 ```bash
 ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 3128 -j DROP
 ipt -I PREROUTING -t mangle -p tcp -s $NET/$MASK -d $ADDR --dport 8080 -j DROP
+ipt -I PREROUTING -t nat -i $TUNTAP -p tcp -s $NET/$MASK ! -d $ADDR --dport 80 -j REDIRECT --to 8080
 ```
-    ipt -I PREROUTING -t nat -i $TUNTAP -p tcp -s $NET/$MASK ! -d $ADDR --dport 80 -j REDIRECT --to 8080
-
 Any changes to this file will be overriden when you next upgrade the grase-coova-chilli package, so make sure you keep a copy.
 
 Future work will include a script that allows you to get the username and group in Dansguardian/Squid so you can do filtering based on user or group
