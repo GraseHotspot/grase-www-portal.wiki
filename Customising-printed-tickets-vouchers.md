@@ -7,9 +7,10 @@ An example customisation by a Bart
 ## Pre HTML
 (The IP addresses/urls here should be replaced with ones that point to the correct locations)
 
-    <div id="welcomemsg"><img src="http://192.168.7.13/fb.png">/HarrysBarBistro <img src="http://192.168.7.13/tw.png">@harrysbarbistro</div>
-    <div id="logo" style="height:60px;width:97px"><img src="http://192.168.7.13/wifi.png"></div>
-
+```html
+<div id="welcomemsg"><img src="http://192.168.7.13/fb.png">/HarrysBarBistro <img src="http://192.168.7.13/tw.png">@harrysbarbistro</div>
+<div id="logo" style="height:60px;width:97px"><img src="http://192.168.7.13/wifi.png"></div>
+```
 
 ## CSS
     @import url(http://fonts.googleapis.com/css?family=Roboto+Condensed);
