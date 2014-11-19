@@ -1,6 +1,6 @@
 Some people are having problems with the hardware setup, so hopefully this will assist.
 
-
+[[images/Hotspot_Hardware_Setup.png]]
 
 First, you need a computer that can run Ubuntu or Debian. Packages in the stable build are compiled for 32 and 64 bit x86. Packages in the nightly build are compiled for 32 and 64 bit x86, as well as ARM. 
 
