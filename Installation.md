@@ -25,6 +25,8 @@ If you didn't follow the Ubuntu Server install instructions, or have installed a
 Then the grasehotspot #6 step will fail, if this happens to you enter these commands to get you updated for the next step:
 **"sudo rm -rf /var/lib/apt/lists/***
 **sudo apt-get update"**
+***
+
 
 6. Then install the components. Currently for a full system, the following command should suffice
     ```sh
