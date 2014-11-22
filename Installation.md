@@ -19,6 +19,12 @@ If you didn't follow the Ubuntu Server install instructions, or have installed a
     ```sh
     $ sudo apt-get update
     ```
+(If you get a result similar to this at the end of the update:
+**"W:Failed to fetch bzip2:/var/lib/apt/lists/partial/it.archive.ubuntu.com_ubuntu_dists_precise-updates_universe_binary-amd64_Packages  Hash Sum mismatch**
+**E:Some index files failed to download. They have been ignored, or old ones used instead."**
+Then the grasehotspot #6 step will fail, if this happens to you enter these commands to get you updated for the next step:
+**"sudo rm -rf /var/lib/apt/lists/***
+**sudo apt-get update"**
 
 6. Then install the components. Currently for a full system, the following command should suffice
     ```sh
