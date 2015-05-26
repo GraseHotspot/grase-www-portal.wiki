@@ -23,7 +23,24 @@ You may wish to disable the Voucher Login form (Username/Password form) if you h
 # Full customisation of Login Page Look
 The Portal Customisation page contains a number of CSS and HTML template fields. These can be used for full customisation of the login form.
 
-## CSS
-Using the "Disable All Default CSS" toggle, you can prevent the loading of any of the default stylesheets. The only CSS that will then be loaded is the CSS in the "Main CSS" template. This allows you to easily apply your own styles without having to constantly override the default styles.
+## Terms and Conditions Template
+By filling in HTML in the Terms and Conditions template, you'll enable the displaying of the Terms and Conditions above the login form. Leaving this template empty will remove the Terms and Conditions section.
 
-Most customisations can be done without disabling the default CSS, and just adding your extra CSS styles to the "Main CSS" template
+## CSS
+Using the **Disable All Default CSS** toggle, you can prevent the loading of any of the default stylesheets. The only CSS that will then be loaded is the CSS in the **Main CSS** template. This allows you to easily apply your own styles without having to constantly override the default styles.
+
+Most customisations can be done without disabling the default CSS, and just adding your extra CSS styles to the **Main CSS** template
+
+## HTML
+By using the **HTML Above Login Form** and **HTML Below Login Form** templates, you can add any extra HTML content you require for your login form. Combined with the custom CSS, you can now completely customise the look of your login form to anything you can think of
+
+
+## Images
+If you need images in your custom login form, upload them to /var/www/images/ and then you can reference them in your CSS/HTML as **href='/images/....'**
+### Logo
+If all you need is your logo, use the "Site Logo" uploader to upload your logo. It's then referenced in the div with id '''return''' allowing you to use CSS to style it. The default CSS for the logo is
+``` css
+#return {
+    background: url('/grase/images/logo.png') bottom right no-repeat;
+}
+```
