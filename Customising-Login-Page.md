@@ -2,6 +2,8 @@ The GRASE Hotspot Login page (for clients) is highly customisable. Basic customi
 
 There should be no need to edit any files to customise the login page, all customisations are possible from the admin interface. If you are finding you want to edit the template files, then file a bug report for what it is you can't change with CSS via the Admin interface.
 
+See [Login Page Customisation Examples](github.com/GraseHotspot/grase-www-portal/wiki/Login-Page-Customisation-Examples) for some examples
+
 # Adding and removing elements
 
 From the Portal Customisation section of the admin interface, the following elements can be turned on and off.
