@@ -10,7 +10,7 @@
 Feel free to add examples of your login page
 
 ## Silly Nyan Cat Login Page
-If you want to be really silly, anything is possible with HTML and CSS. With only a little bit of CSS, and by disabling some elements (no HTML modifications other than removing the TOS), you can have a funky Nyan can login page that is includes a username field rotated 90 degrees!
+If you want to be really silly, anything is possible with HTML and CSS. With only a little bit of CSS, and by disabling some elements (no HTML modifications other than removing the TOS), you can have a funky Nyan cat login page that is includes a username field rotated 90 degrees!
 
 [[images/NyanCatLogin.png]]
 ``` css
