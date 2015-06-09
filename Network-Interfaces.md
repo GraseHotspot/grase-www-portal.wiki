@@ -35,5 +35,9 @@ iface eth1 inet manual
 
 ```
 
-
-
+## Disabling Network Manager dnsmasq
+You may also find you need to disable Network Managers dnsmasq daemon. Run the following commands (with sudo, or as root) to disable it.
+```bash
+sed -i -e 's/dns=dnsmasq/#dns=dnsmasq/' /etc/NetworkManager/NetworkManager.conf
+restart network-manager
+```
