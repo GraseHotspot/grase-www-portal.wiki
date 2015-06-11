@@ -41,3 +41,9 @@ You may also find you need to disable Network Managers dnsmasq daemon. Run the f
 sed -i -e 's/dns=dnsmasq/#dns=dnsmasq/' /etc/NetworkManager/NetworkManager.conf
 restart network-manager
 ```
+
+This may not be enough, you may also need to run
+```bash
+sed -i -e 's/bind-interfaces/#bind-interfaces/' /etc/dnsmasq.d/network-manager
+```
+Then reboot
