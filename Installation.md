@@ -35,7 +35,7 @@ Then the grasehotspot #6 step will fail, if this happens to you enter these comm
 
 6. Then install the components. Currently for a full system, the following command should suffice
     ```sh
-    $ sudo apt-get install grase-www-portal grase-conf-freeradius grase-conf-squid3 grase-conf-openvpn
+    $ sudo apt-get install grase-www-portal grase-conf-freeradius grase-conf-openvpn
     ```  
 This will download all the requested packages and their dependencies and install them. It will ask a few questions which are needed to finish setting it up. See the below sections for answering these questions  
 If you have issues installing coova-chilli, see [http://support.rstudio.org/help/kb/advanced/installing-openssl-098-on-debian-7-wheezy](http://support.rstudio.org/help/kb/advanced/installing-openssl-098-on-debian-7-wheezy) for more information on installing libssl0.9.8
