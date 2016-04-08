@@ -58,20 +58,7 @@ HS_SSLCERTFILE=/path/to/cert
 Edit /usr/share/grase/www/uam/js/jqchilli.js to use https and change hostname and port to 4990.
 
 
-From
-
-----
-.
-.
-.
-var urlRoot = 'http://' + chilliController.host + ':' + chilliController.port + '/json/'; // TODO make this dynamic
-----
-
-To
-
-----
-.
-.
-var urlRoot = 'https://' + chilliController.host + ':' + chilliController.port + '/json/'; // TODO make this dynamic
-.
-----
+```diff
+-var urlRoot = 'http://' + chilliController.host + ':' + chilliController.port + '/json/'; // TODO make this dynamic
++var urlRoot = 'https://' + chilliController.host + ':' + chilliController.port + '/json/'; // TODO make this dynamic
+```
