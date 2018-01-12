@@ -1,5 +1,5 @@
 ## Basic install instructions
-
+dont work by IPv6  
 1. Install Ubuntu Server to computer. [Ubuntu Server Installation](http://grasehotspot.org/documentation/ubuntu-server-installation/ "Ubuntu Server Installation") (Ubuntu 12.04 (LTS) is tested and currently supported. Debian 6 is also currently supported)  
 If you didn't follow the Ubuntu Server install instructions, or have installed a GUI, please check the [[Hardware Setup|Hardware-Setup]] page for some important information about the network card setup.
 
